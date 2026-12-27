@@ -399,9 +399,9 @@ details p{padding:0 1.5rem 1.4rem 0;max-width:38em}
 .ogrid .ofull{grid-column:1/-1}
 .ogrid label{font:600 1.02rem/1.5 var(--head);color:var(--head-ink)}
 .ogrid label small{margin-left:.4rem;font:400 .92rem/1.5 var(--body);color:var(--soft)}
-.oform input,.oform textarea{width:100%;min-height:48px;padding:.55rem .9rem;border:1px solid #c9d6de;border-radius:12px;background:#fff;color:var(--ink);font:400 1.05rem/1.6 var(--body)}
+.oform input:not([type=radio]),.oform textarea{width:100%;min-height:48px;padding:.55rem .9rem;border:1px solid #c9d6de;border-radius:12px;background:#fff;color:var(--ink);font:400 1.05rem/1.6 var(--body)}
 .oform textarea{min-height:88px;resize:vertical}
-.oform input:focus,.oform textarea:focus{border-color:#6f9cb5;outline:3px solid #6fb1ce66;outline-offset:1px}
+.oform input:not([type=radio]):focus,.oform textarea:focus{border-color:#6f9cb5;outline:3px solid #6fb1ce66;outline-offset:1px}
 .omsg{min-height:1.6em;margin:0;font:600 1rem/1.6 var(--head);color:#8a4a2a}
 .omsg.ok{color:#2f6f51}
 .orow{display:flex;flex-wrap:wrap;gap:.7rem}
