@@ -379,6 +379,37 @@ details p{padding:0 1.5rem 1.4rem 0;max-width:38em}
 .store h3{font-size:1.4rem;font-weight:600}
 .store .btn{min-width:170px}
 .btn[aria-disabled=true]{background:#ffffff99;border:1px dashed #a88c4c;color:#6a5524;cursor:default;box-shadow:none}
+/* 주문서: 결제 준비 중 — 주문은 메일로 받는다 */
+.order{background:linear-gradient(var(--ivory),#fffcf500 9rem),radial-gradient(44rem 28rem at 88% 100%,#f8e9c6,#f8e9c600),radial-gradient(40rem 26rem at 8% 30%,#cfe6f1,#cfe6f100)}
+.order .wrap{padding-block:4.5rem 5.5rem}
+.order .lead{margin:.9rem 0 1.2rem;max-width:38em}
+.shop .lead a{color:var(--head-ink);text-underline-offset:4px;text-decoration-color:var(--goldline)}
+.obadge{display:inline-block;vertical-align:middle;margin-left:.6rem;padding:.28rem .9rem;border-radius:999px;border:1px dashed #a88c4c;background:#fff8e6;color:#6a5524;font:600 .95rem/1.5 var(--head);letter-spacing:0}
+.onotice{margin:0 0 1.4rem;padding:.9rem 1.2rem;border-radius:14px;background:#fbf1d6;color:#4b3a12;font:600 1.08rem/1.65 var(--head);max-width:40em}
+.oform{padding:1.8rem 2rem 1.6rem;display:grid;gap:1.1rem}
+.opick{border:0;padding:0;margin:0;display:grid;gap:.6rem}
+.opick legend{font:600 1.08rem/1.5 var(--head);color:var(--head-ink);margin-bottom:.5rem;padding:0}
+.opick label{display:flex;align-items:center;gap:.8rem;padding:.65rem 1rem;border-radius:14px;border:1px solid #d3b981;background:#fffdf8;cursor:pointer}
+.opick label:has(input:checked){background:linear-gradient(180deg,#fbf1d6,#efd798);border-color:#b8984f}
+.opick input{flex:none;width:22px;height:22px;accent-color:#6f9cb5;cursor:pointer}
+.opick b{font:600 1.08rem/1.4 var(--head);color:var(--head-ink)}
+.opick small{margin-left:.6rem;font:400 .95rem/1.4 var(--body);color:var(--soft)}
+.ogrid{display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1.2rem}
+.ogrid>div{display:grid;gap:.3rem;align-content:start}
+.ogrid .wide{grid-column:1/-1}
+.ogrid label{font:600 1.02rem/1.5 var(--head);color:var(--head-ink)}
+.ogrid label small{margin-left:.4rem;font:400 .92rem/1.5 var(--body);color:var(--soft)}
+.oform input,.oform textarea{width:100%;min-height:48px;padding:.55rem .9rem;border:1px solid #c9d6de;border-radius:12px;background:#fff;color:var(--ink);font:400 1.05rem/1.6 var(--body)}
+.oform textarea{min-height:88px;resize:vertical}
+.oform input:focus,.oform textarea:focus{border-color:#6f9cb5;outline:3px solid #6fb1ce66;outline-offset:1px}
+.omsg{min-height:1.6em;margin:0;font:600 1rem/1.6 var(--head);color:#8a4a2a}
+.omsg.ok{color:#2f6f51}
+.orow{display:flex;flex-wrap:wrap;gap:.7rem}
+.orow .btn{cursor:pointer}
+.onote{max-width:46em;font-size:.98rem;line-height:1.7;color:var(--soft)}
+.onote b{color:var(--head-ink);font-weight:600}
+.onote a{color:var(--head-ink);text-underline-offset:4px;text-decoration-color:var(--goldline)}
+@media (max-width:620px){.order .wrap{padding-block:3.4rem 4rem}.oform{padding:1.3rem 1.1rem 1.2rem}.ogrid{grid-template-columns:1fr}.orow .btn{flex:1 1 100%}}
 
 footer{background:linear-gradient(180deg,#e4f1f7,#cfe5f0);border-top:1px solid #e3d2a8;font-size:1rem}
 footer .wrap{padding-block:3rem;display:grid;gap:.5rem}
@@ -752,10 +783,32 @@ footer .brand{gap:1.1rem;margin-bottom:1.2rem}
 
 <section class="shop" id="shop"><div class="wrap">
   <h2>구매처 안내</h2>
-  <p class="lead">아직 판매를 시작하지 않았습니다. 심사가 끝나면 아래 버튼이 구매 페이지로 연결됩니다. 이 홈페이지에서는 결제를 받지 않습니다.</p>
+  <p class="lead">아직 판매를 시작하지 않았습니다. 심사가 끝나면 아래 버튼이 구매 페이지로 연결됩니다. 이 홈페이지에서는 카드 결제를 받지 않습니다. 결제는 준비 중이고, 아래 <a href="#order">주문서</a>로 미리 주문을 받고 있습니다.</p>
   <div class="store glass"><div><h3>스마트스토어 유수반석</h3><p>네이버에서 만나는 Yusubanseok 책방입니다.</p></div><a class="btn" data-link="smartstore">구매하러 가기</a></div>
   <div class="store glass"><div><h3>유페이퍼</h3><p>전자책을 파는 서점입니다.</p></div><a class="btn" data-link="upaper">구매하러 가기</a></div>
 <div class="cpb" style="margin:28px auto 0;text-align:center"><p style="font-size:0.82rem;color:#4a5568;line-height:1.6;margin:0 0 10px">이 홈페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p><a class="cpm" href="https://link.coupang.com/a/jOP8bYstxY" target="_blank" referrerpolicy="unsafe-url"><img src="https://ads-partners.coupang.com/banners/1073006?trackingCode=AF4678892&subId=&traceId=V0-301-f5c692db558def48-I1073006&w=320&h=100" alt=""></a><a class="cpp" href="https://link.coupang.com/a/jOQlVna3oq" target="_blank" referrerpolicy="unsafe-url"><img src="https://ads-partners.coupang.com/banners/1073012?trackingCode=AF4678892&subId=&traceId=V0-301-f5c692db558def48-I1073012&w=728&h=90" alt=""></a><style>.cpm{display:inline-block}.cpp{display:none}@media(min-width:760px){.cpm{display:none}.cpp{display:inline-block}}</style></div>
+</div></section>
+
+<section class="order" id="order" aria-labelledby="orh"><div class="wrap">
+  <h2 id="orh">주문서 <span class="obadge">결제 준비 중</span></h2>
+  <p class="lead">지금은 결제 화면을 공사하고 있습니다. 아래 주문서를 보내 주시면 하나씩 확인해 답장드립니다.</p>
+  <p class="onotice">결제는 준비 중이며, 주문 확인 뒤 입금 안내와 책 파일을 보내 드립니다.</p>
+  <form class="oform glass" id="oform" novalidate>
+    <fieldset class="opick">
+      <legend>주문할 책</legend>
+      <label><input type="radio" name="obook" value="1권 베레시트" checked><span><b>1권 베레시트</b><small>판매 심사중</small></span></label>
+      <label><input type="radio" name="obook" value="2권 노아흐"><span><b>2권 노아흐</b><small>도서관 공개 완료</small></span></label>
+      <label><input type="radio" name="obook" value="3권 레크 레카"><span><b>3권 레크 레카</b><small>집필 중 · 출간 후 안내</small></span></label>
+    </fieldset>
+    <div class="ogrid">
+      <div><label for="oname">이름 <small>필수</small></label><input id="oname" name="name" type="text" autocomplete="name" required maxlength="40" placeholder="받으실 분 이름"></div>
+      <div><label for="ocontact">연락처 <small>전화 또는 이메일 · 필수</small></label><input id="ocontact" name="contact" type="text" autocomplete="tel" required maxlength="80" placeholder="010-0000-0000 또는 메일 주소"></div>
+      <div class="wide"><label for="omemo">남기실 말 <small>선택</small></label><textarea id="omemo" name="memo" rows="3" maxlength="500" placeholder="궁금한 점이나 받고 싶은 방법을 적어 주세요."></textarea></div>
+    </div>
+    <p class="omsg" id="omsg" role="status" aria-live="polite"></p>
+    <div class="orow"><button type="submit" class="btn" id="ogo">주문하기</button><button type="button" class="btn line" id="ocopy">주문 내용 복사</button></div>
+    <p class="onote">「주문하기」를 누르면 이 기기의 메일 앱에 <b>tjrwnd300300@gmail.com</b> 앞으로 보낼 메일이 열립니다. 메일 앱이 없다면 「주문 내용 복사」를 누른 뒤 <a href="mailto:tjrwnd300300@gmail.com">tjrwnd300300@gmail.com</a>으로 보내 주세요. 이름과 연락처는 주문 확인에만 씁니다.</p>
+  </form>
 </div></section>
 </main>
 
@@ -1406,6 +1459,38 @@ addEventListener("pagehide", hush);
   function back() { lock = 0; open.forEach(o => { o[0].className = ""; o[2](); }); open = []; }
   pick("mkind", [["그림", "같은 그림"], ["영어", "우리말과 영어"], ["히브리어", "우리말과 히브리어"]], () => kind, k => { kind = k; }); pick("mlev", LEV.map((x, i) => [i, x[0] + " " + x[1] + "쌍"]), () => lev, k => { lev = k; });
   byId("mnew").onclick = deal; deal(); }
+/* 주문서: 결제가 준비될 때까지 주문 내용만 메일로 받는다 */
+{
+  const form = byId("oform"), omsg = byId("omsg"), MAIL = "tjrwnd300300@gmail.com";
+  if (form) {
+    const val = id => (byId(id).value || "").trim();
+    const book = () => { const c = form.querySelector('input[name="obook"]:checked'); return c ? c.value : ""; };
+    const lines = () => ["유수반석 홈페이지 주문서입니다.", "", "도서: " + book(), "이름: " + val("oname"), "연락처: " + val("ocontact"), "남기실 말: " + (val("omemo") || "(없음)"), "", "결제는 준비 중이며, 주문 확인 뒤 입금 안내와 책 파일을 보내 드립니다."];
+    const say = (t, ok) => { omsg.textContent = t; omsg.className = "omsg" + (ok ? " ok" : ""); };
+    const check = () => {
+      if (!book()) { say("주문할 책을 골라 주세요."); return false; }
+      if (!val("oname")) { byId("oname").focus(); say("이름을 적어 주세요."); return false; }
+      const c = val("ocontact");
+      if (!c) { byId("ocontact").focus(); say("연락처(전화 또는 이메일)를 적어 주세요."); return false; }
+      const phone = /^[\d\s\-+().]+$/.test(c) && (c.match(/\d/g) || []).length >= 9, email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c);
+      if (!phone && !email) { byId("ocontact").focus(); say("연락처는 전화번호나 이메일 주소로 적어 주세요."); return false; }
+      return true;
+    };
+    const fallback = text => { try { const t = mk("textarea"); t.value = text; t.setAttribute("readonly", ""); t.style.cssText = "position:fixed;left:-9999px;top:0;opacity:0"; document.body.append(t); t.select(); const ok = document.execCommand("copy"); t.remove(); return ok; } catch { return false; } };
+    form.addEventListener("submit", e => {
+      e.preventDefault();
+      if (!check()) return;
+      const a = mk("a"); a.href = "mailto:" + MAIL + "?subject=" + encodeURIComponent("[유수반석 주문] " + book() + " - " + val("oname")) + "&body=" + encodeURIComponent(lines().join("\n")); document.body.append(a); a.click(); a.remove();
+      say("메일 앱이 열렸는지 확인해 주세요. 열리지 않으면 「주문 내용 복사」를 눌러 " + MAIL + "으로 보내 주세요.", true);
+    });
+    byId("ocopy").onclick = () => {
+      if (!check()) return;
+      const text = "받는 사람: " + MAIL + "\n제목: [유수반석 주문] " + book() + " - " + val("oname") + "\n\n" + lines().join("\n");
+      const win = () => say("주문 내용을 복사했어요. " + MAIL + " 앞으로 붙여넣어 보내 주세요.", true), lose = () => say("복사가 잘 되지 않았어요. 화면의 내용을 길게 눌러 복사해 주세요.");
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(win, () => fallback(text) ? win() : lose()); else (fallback(text) ? win() : lose());
+    };
+  }
+}
 </script>
 </body>
 </html>
